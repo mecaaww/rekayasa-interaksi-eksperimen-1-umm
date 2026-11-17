@@ -38,3 +38,11 @@ Pratinjau melalui CUA tidak dapat dimulai karena kernel assets pada lingkungan t
 ## Iterasi 3 — Perbaikan tampilan ponsel
 
 Tiga belas pemeriksaan browser lulus setelah perbaikan server. Pemeriksaan screenshot menemukan pilihan program studi pada form ponsel terlalu sempit sehingga teks opsi terpotong. Kedua dropdown diubah menjadi satu kolom pada layar kecil. Pemeriksaan browser diulang untuk memverifikasi perubahan ini.
+
+## Iterasi 4 — Revisi pengguna pada Eksperimen 1
+
+Permintaan: mengganti label menjadi Advanced Search, menyamakan font dengan judul karya pada screenshot, dan menyediakan PRD.md serta Eksperimen 1 yang diperbarui.
+
+Font referensi di kode aplikasi adalah DM Sans. Label akses, navigasi, dan breadcrumb diganti menjadi Advanced Search. Font judul besar dan detail disamakan menjadi DM Sans; ukuran judul disesuaikan agar tetap muat. PRD.md ditata sebagai Markdown dan memuat ketentuan label serta font tersebut. Revisi dicatat sebagai versi 1.1; baseline awal tetap tersedia pada tag eksperimen-1-v1. Ini adalah revisi Eksperimen 1, bukan pelaksanaan Eksperimen 2.
+
+Validasi revisi: 13 pemeriksaan browser kembali lulus. Font DM Sans terkonfirmasi termuat pada empat halaman dan tidak ada label akses lama pada navigasi, tombol, breadcrumb, atau judul bagian. Screenshot desktop dan ponsel telah diperbarui serta diperiksa. Hasil khusus label/font tersimpan pada verifikasi-revisi.json.

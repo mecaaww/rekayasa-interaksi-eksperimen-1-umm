@@ -2,12 +2,15 @@
   "experiment": "A / 1 — PRD only",
   "source": "202310370311425_Rima Marsya Putri Sabrina_Worksheet8_PRD.docx",
   "source_sha256": "df66439635dec1f0f423e5b88401d211d7c16eaf6b0eff1acd18478965cfd887",
-  "prd_sha256": "4fad583b1ec1761cd1e77d854b383cace0d350128306e9baab6e12721d4d51ec",
+  "prd_sha256": "b34c7b54561e1fc572cb655c2aaca311b9110dc049734fa2b5a82b3c35295f88",
   "prepared_at": "2026-11-17T18:43:59.084933+07:00",
   "platform": "Codex",
   "product_input": [
     "PRD.md"
   ],
   "method_source": "https://docs.google.com/presentation/d/1shDIPxmKjPPb9pm7fJdRQU3ZQ_PqPY0XGAfLKFe_uus/edit",
-  "note": "PRD disalin dari paragraf Word tanpa tambahan spesifikasi produk. Contoh kalender pada Drive hanya diidentifikasi sebagai contoh, bukan kebutuhan produk UMM."
+  "note": "PRD awal diekstrak dari Word. Versi 1.1 merapikan format Markdown dan menambahkan permintaan pengguna: label Advanced Search serta font DM Sans. Enam kebutuhan UX01–UX06 dipertahankan. Hash PRD menggunakan baris LF; sumber Word tidak diubah.",
+  "original_prd_sha256": "4fad583b1ec1761cd1e77d854b383cace0d350128306e9baab6e12721d4d51ec",
+  "prd_version": "1.1",
+  "revised_at": "2026-11-17T12:12:18.734Z"
 }

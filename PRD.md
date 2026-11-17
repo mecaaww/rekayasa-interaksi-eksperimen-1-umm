@@ -1,89 +1,107 @@
-Product Requirements Documen
+# Product Requirements Document
 
-Tujuan dan pengguna
+Perbaikan Pencarian UMM Institutional Repository
 
-Mahasiswa menggunakan UMM Institutional Repository untuk mencari referensi tugas akhir. Perbaikan ini bertujuan agar mereka dapat memulai pencarian dengan mudah, mengganti kata kunci langsung dari halaman hasil, serta mempersempit hasil melalui pencarian lanjutan yang mudah dipahami.
+**Versi:** 1.1  
+**Eksperimen:** 1 / A, PRD Only  
+**Tanggal revisi:** 17 November 2026
 
-Dalam riset WS 5–7, R1 harus kembali ke halaman sebelumnya untuk mencari ulang. R2 kesulitan memahami beberapa kolom pencarian lanjutan. R3 kesulitan menemukan cara memulai pencarian dan menentukan tindakan setelah hasil muncul.
+## Tujuan dan pengguna
 
-Cakupan dan prioritas
+Mahasiswa menggunakan UMM Institutional Repository untuk mencari referensi tugas akhir. Perbaikan ini bertujuan agar mereka dapat memulai pencarian dengan mudah, mengganti kata kunci langsung dari halaman hasil, serta mempersempit hasil melalui Advanced Search yang mudah dipahami.
 
-Cakupan meliputi halaman awal, halaman hasil, dan formulir pencarian lanjutan. Akses ke detail karya mendukung tindakan dari halaman hasil. Perubahan akun, unggah karya, dan algoritma pencarian berada di luar cakupan perbaikan ini.
+Dalam riset WS 5–7, R1 harus kembali ke halaman sebelumnya untuk mencari ulang. R2 kesulitan memahami beberapa kolom Advanced Search. R3 kesulitan menemukan cara memulai pencarian dan menentukan tindakan setelah hasil muncul.
+
+## Cakupan dan prioritas
+
+Cakupan meliputi halaman awal, halaman hasil, dan formulir Advanced Search. Akses ke detail karya mendukung tindakan dari halaman hasil. Perubahan akun, unggah karya, dan algoritma pencarian berada di luar cakupan perbaikan ini.
 
 Pencarian ulang dari halaman hasil (UX01) menjadi fokus pertama karena hambatan ini muncul pada R1 dan R3. UX02, UX03, UX04, dan UX06 mendukung alur utama. Konteks hasil (UX05) merupakan kebutuhan pendukung.
 
-Alur yang diusulkan
+## Alur yang diusulkan
 
 Pencarian awal. Halaman awal → masukkan kata kunci → pilih Cari → tinjau hasil.
 
 Pencarian ulang. Halaman hasil → ganti kata kunci → pilih Cari → tinjau hasil terbaru.
 
-Pencarian lanjutan. Halaman hasil → buka Pencarian lanjutan → isi kriteria → terapkan → tinjau hasil → ubah kriteria bila perlu.
+Advanced Search. Halaman hasil → buka Advanced Search → isi kriteria → terapkan → tinjau hasil → ubah kriteria bila perlu.
 
-Dasar penyusunan
+## Dasar penyusunan
 
 WS 3 User dan Stakeholder, WS 5 User Interview versi revisi, WS 6 Empathy Map dan Persona, WS 7 User Journey, serta pemetaan kebutuhan dan User Stories di WS 8.
 
-Kebutuhan produk
+## Kebutuhan produk
 
-UX01 Pencarian ulang dari halaman hasil
+### UX01 Pencarian ulang dari halaman hasil
 
-Prioritas. P1 Fokus pertama
+**Prioritas.** P1 Fokus pertama
 
-Kebutuhan pengguna. Pengguna membutuhkan cara mengganti kata kunci tanpa kembali ke halaman sebelumnya agar pencarian ulang lebih praktis.
+**Kebutuhan pengguna.** Pengguna membutuhkan cara mengganti kata kunci tanpa kembali ke halaman sebelumnya agar pencarian ulang lebih praktis.
 
-Fungsi yang diusulkan. Sistem menyediakan kolom kata kunci dan tindakan Cari pada halaman hasil untuk menjalankan pencarian ulang.
+**Fungsi yang diusulkan.** Sistem menyediakan kolom kata kunci dan tindakan Cari pada halaman hasil untuk menjalankan pencarian ulang.
 
-Kriteria penerimaan. Pengguna dapat mencari dengan kata kunci baru dari halaman hasil tanpa kembali ke halaman awal atau meminta arahan fasilitator.
+**Kriteria penerimaan.** Pengguna dapat mencari dengan kata kunci baru dari halaman hasil tanpa kembali ke halaman awal atau meminta arahan fasilitator.
 
-UX02 Akses pencarian awal
+### UX02 Akses pencarian awal
 
-Prioritas. P1 Tinggi
+**Prioritas.** P1 Tinggi
 
-Kebutuhan pengguna. Pengguna membutuhkan kejelasan tempat memulai pencarian agar dapat bertindak tanpa menebak fungsi elemen halaman.
+**Kebutuhan pengguna.** Pengguna membutuhkan kejelasan tempat memulai pencarian agar dapat bertindak tanpa menebak fungsi elemen halaman.
 
-Fungsi yang diusulkan. Sistem menampilkan akses pencarian utama dengan label Kata kunci dan Cari yang konsisten.
+**Fungsi yang diusulkan.** Sistem menampilkan akses pencarian utama dengan label Kata kunci dan Cari yang konsisten.
 
-Kriteria penerimaan. Pengguna dapat mengenali tempat memasukkan kata kunci dan memulai pencarian tanpa membuka menu yang tidak terkait atau meminta arahan.
+**Kriteria penerimaan.** Pengguna dapat mengenali tempat memasukkan kata kunci dan memulai pencarian tanpa membuka menu yang tidak terkait atau meminta arahan.
 
-UX03 Petunjuk isian pencarian lanjutan
+### UX03 Petunjuk isian Advanced Search
 
-Prioritas. P1 Tinggi
+**Prioritas.** P1 Tinggi
 
-Kebutuhan pengguna. Pengguna membutuhkan pemahaman fungsi dan cara mengisi kolom agar dapat memasukkan kriteria dengan yakin.
+**Kebutuhan pengguna.** Pengguna membutuhkan pemahaman fungsi dan cara mengisi kolom agar dapat memasukkan kriteria dengan yakin.
 
-Fungsi yang diusulkan. Sistem menyediakan label, penjelasan, contoh, dan status wajib atau opsional pada tiap kolom pencarian lanjutan.
+**Fungsi yang diusulkan.** Sistem menyediakan label, penjelasan, contoh, dan status wajib atau opsional pada tiap kolom Advanced Search.
 
-Kriteria penerimaan. Pengguna dapat menjelaskan fungsi kolom dan mengisinya sesuai petunjuk tanpa arahan. Petunjuk tetap terbaca saat pengguna mengetik.
+**Kriteria penerimaan.** Pengguna dapat menjelaskan fungsi kolom dan mengisinya sesuai petunjuk tanpa arahan. Petunjuk tetap terbaca saat pengguna mengetik.
 
-Kebutuhan produk lanjutan
+## Kebutuhan produk lanjutan
 
-UX04 Penyesuaian kriteria pencarian
+### UX04 Penyesuaian kriteria pencarian
 
-Prioritas. P1 Tinggi
+**Prioritas.** P1 Tinggi
 
-Kebutuhan pengguna. Pengguna membutuhkan arah untuk mempersempit dan menyesuaikan pencarian agar hasil sesuai kebutuhan referensi.
+**Kebutuhan pengguna.** Pengguna membutuhkan arah untuk mempersempit dan menyesuaikan pencarian agar hasil sesuai kebutuhan referensi.
 
-Fungsi yang diusulkan. Sistem menyediakan akses Pencarian lanjutan, petunjuk, tindakan Terapkan pencarian, dan Ubah kriteria.
+**Fungsi yang diusulkan.** Sistem menyediakan akses Advanced Search, petunjuk, tindakan Terapkan pencarian, dan Ubah kriteria.
 
-Kriteria penerimaan. Dari halaman hasil, pengguna dapat menemukan pencarian lanjutan, menerapkan kriteria sesuai skenario, lalu mengubahnya tanpa arahan.
+**Kriteria penerimaan.** Dari halaman hasil, pengguna dapat menemukan Advanced Search, menerapkan kriteria sesuai skenario, lalu mengubahnya tanpa arahan.
 
-UX05 Konteks hasil pencarian
+### UX05 Konteks hasil pencarian
 
-Prioritas. P2 Sedang
+**Prioritas.** P2 Sedang
 
-Kebutuhan pengguna. Pengguna membutuhkan konteks pencarian yang jelas untuk memahami hasil dan menentukan penyesuaian.
+**Kebutuhan pengguna.** Pengguna membutuhkan konteks pencarian yang jelas untuk memahami hasil dan menentukan penyesuaian.
 
-Fungsi yang diusulkan. Sistem menampilkan kata kunci atau kriteria aktif pada hasil dan memperbaruinya setelah pencarian berubah.
+**Fungsi yang diusulkan.** Sistem menampilkan kata kunci atau kriteria aktif pada hasil dan memperbaruinya setelah pencarian berubah.
 
-Kriteria penerimaan. Pengguna dapat menyebutkan kata kunci atau kriteria aktif secara benar setelah pencarian awal dan setelah perubahan pencarian.
+**Kriteria penerimaan.** Pengguna dapat menyebutkan kata kunci atau kriteria aktif secara benar setelah pencarian awal dan setelah perubahan pencarian.
 
-UX06 Tindakan setelah hasil muncul
+### UX06 Tindakan setelah hasil muncul
 
-Prioritas. P1 Tinggi
+**Prioritas.** P1 Tinggi
 
-Kebutuhan pengguna. Pengguna membutuhkan kejelasan pilihan langkah setelah hasil muncul agar dapat melanjutkan sesuai tujuan.
+**Kebutuhan pengguna.** Pengguna membutuhkan kejelasan pilihan langkah setelah hasil muncul agar dapat melanjutkan sesuai tujuan.
 
-Fungsi yang diusulkan. Sistem menyediakan label tindakan melihat detail, mencari ulang, dan pencarian lanjutan pada halaman hasil.
+**Fungsi yang diusulkan.** Sistem menyediakan label tindakan melihat detail, mencari ulang, dan Advanced Search pada halaman hasil.
 
-Kriteria penerimaan. Pengguna dapat memilih tindakan yang sesuai skenario pada halaman hasil tanpa mencoba menu yang tidak terkait atau meminta arahan.
+**Kriteria penerimaan.** Pengguna dapat memilih tindakan yang sesuai skenario pada halaman hasil tanpa mencoba menu yang tidak terkait atau meminta arahan.
+
+## Ketentuan label dan font
+
+Bagian pencarian dengan kriteria tambahan menggunakan label **Advanced Search** pada navigasi, tautan, tombol akses, breadcrumb, dan judul bagiannya. Label ini menggantikan Pencarian lanjutan. Tindakan **Cari**, **Terapkan pencarian**, **Ubah kriteria**, dan **Lihat detail** tetap memakai istilah tersebut.
+
+Seluruh teks antarmuka menggunakan **DM Sans**, termasuk judul beranda, judul bagian, judul hasil, judul detail karya, label, isi, dan tombol. Font ini sama dengan font judul karya pada daftar hasil yang dijadikan contoh oleh pengguna. Font cadangan adalah Arial dan sans-serif. Tidak menggunakan Times New Roman atau font serif lainnya. Ukuran dan bobot teks boleh berbeda untuk menjaga hierarki dan keterbacaan pada desktop serta ponsel.
+
+## Batas implementasi Eksperimen 1
+
+Hasil berupa prototipe web untuk mencoba halaman awal, hasil pencarian, Advanced Search, dan detail karya. Koleksi prototipe menggunakan data contoh yang diberi penanda; tidak mengklaim terhubung dengan database UMM atau menyediakan berkas karya asli.
+
+Dokumen ini menjadi satu dokumen kebutuhan produk untuk Eksperimen 1. Revisi versi 1.1 mempertahankan enam kebutuhan UX01–UX06 dan menambahkan arahan label serta font yang diminta pengguna. Dokumen spesifikasi Eksperimen 2 tidak digunakan.

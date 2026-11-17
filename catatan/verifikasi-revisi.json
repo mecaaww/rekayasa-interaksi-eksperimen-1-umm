@@ -1,0 +1,46 @@
+{
+  "version": "1.1",
+  "checkedAt": "2026-11-17T12:13:50.513Z",
+  "pages": [
+    {
+      "route": "#/",
+      "headingFonts": [
+        "\"DM Sans\", Arial, sans-serif"
+      ],
+      "referenceFont": null,
+      "advancedSearchLinks": 2,
+      "oldLabelCount": 0,
+      "fontLoaded": true
+    },
+    {
+      "route": "#/hasil",
+      "headingFonts": [
+        "\"DM Sans\", Arial, sans-serif"
+      ],
+      "referenceFont": "\"DM Sans\", Arial, sans-serif",
+      "advancedSearchLinks": 2,
+      "oldLabelCount": 0,
+      "fontLoaded": true
+    },
+    {
+      "route": "#/lanjutan",
+      "headingFonts": [
+        "\"DM Sans\", Arial, sans-serif"
+      ],
+      "referenceFont": null,
+      "advancedSearchLinks": 1,
+      "oldLabelCount": 0,
+      "fontLoaded": true
+    },
+    {
+      "route": "#/karya/demo-01",
+      "headingFonts": [
+        "\"DM Sans\", Arial, sans-serif"
+      ],
+      "referenceFont": null,
+      "advancedSearchLinks": 2,
+      "oldLabelCount": 0,
+      "fontLoaded": true
+    }
+  ]
+}

@@ -1,6 +1,6 @@
 # Eksperimen 1 Pencarian Repository UMM
 
-Aplikasi baseline berdasarkan PRD WS 8 untuk mempermudah pencarian referensi pada UMM Institutional Repository. Hanya `PRD.md` digunakan sebagai dokumen kebutuhan produk. Eksperimen 2 belum dibuat.
+Aplikasi baseline berdasarkan PRD WS 8 untuk mempermudah pencarian referensi pada UMM Institutional Repository. `PRD.md` versi 1.1 menjadi dokumen kebutuhan produk dan mencakup revisi label Advanced Search serta font DM Sans yang diminta pengguna. Eksperimen 2 belum dibuat.
 
 - Repository: https://github.com/mecaaww/rekayasa-interaksi-eksperimen-1-umm
 - Hosting privat: https://marsya-repository-umm-eksperimen-1.teal-pony-8760.chatgpt.site
@@ -45,7 +45,7 @@ Untuk menjalankan ulang pemeriksaan browser secara opsional, sediakan Playwright
 
 ## Struktur
 
-- `PRD.md`: salinan teks PRD sumber, tidak diperkaya dengan spesifikasi Eksperimen 2.
+- `PRD.md`: PRD Markdown dengan enam kebutuhan WS 8 dan revisi label serta font dari pengguna; tanpa spesifikasi Eksperimen 2.
 - `dist/`: aplikasi yang dipublikasikan, terdiri dari HTML, CSS, JavaScript, dan 12 karya fiktif.
 - `tests/`: tes fungsi dan alur browser.
 - `catatan/`: asal sumber, catatan iterasi, hasil teknis, dan screenshot.
@@ -56,10 +56,10 @@ Untuk menjalankan ulang pemeriksaan browser secara opsional, sediakan Playwright
 
 Aplikasi ini adalah prototipe antarmuka untuk eksperimen akademik, bukan situs resmi UMM. Semua judul, penulis, dan abstrak pada koleksi merupakan data contoh. Tidak ada koneksi ke database UMM, akun pengguna, unggah karya, atau unduh dokumen asli. Pencocokan teks lokal hanya menyediakan respons demo; tidak menggantikan algoritma repository.
 
-Kriteria aktif disimpan di URL sehingga tautan dapat dibuka ulang. Font menggunakan Google Fonts dengan fallback lokal. Tidak ada analytics atau pengiriman kata kunci pencarian ke server.
+Kriteria aktif disimpan di URL sehingga tautan dapat dibuka ulang. Seluruh antarmuka menggunakan DM Sans dari Google Fonts dengan fallback Arial/sans-serif. Tidak ada analytics atau pengiriman kata kunci pencarian ke server.
 
 Keberhasilan pengguna menyelesaikan tugas tanpa arahan masih perlu diuji dengan responden. Kelulusan tes teknis tidak membuktikan keberhasilan uji pengguna.
 
 ## Penyimpanan baseline
 
-Git mencatat input awal, implementasi, dan perbaikan yang ditemukan pada pemeriksaan. Gunakan tag `eksperimen-1-v1` sebagai baseline. Saat mengerjakan Eksperimen 2, gunakan folder atau branch terpisah dan pertahankan baseline ini agar perbandingan dapat ditelusuri.
+Git mencatat input awal, implementasi, dan perbaikan yang ditemukan pada pemeriksaan. Versi awal tersimpan pada tag `eksperimen-1-v1`; gunakan tag `eksperimen-1-v1.1` untuk revisi Advanced Search dan DM Sans. Saat mengerjakan Eksperimen 2, gunakan folder atau branch terpisah dan pertahankan baseline ini agar perbandingan dapat ditelusuri.
