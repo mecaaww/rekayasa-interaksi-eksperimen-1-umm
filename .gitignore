@@ -1,0 +1,9 @@
+node_modules/
+.sites-runtime/
+.sites-build/
+*.log
+*.tar.gz
+*.tgz
+.env
+.env.*
+!.env.example

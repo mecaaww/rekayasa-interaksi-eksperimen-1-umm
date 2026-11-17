@@ -1,0 +1,30 @@
+# Catatan Eksperimen 1
+
+## Permintaan pengguna
+
+“Lanjut kesini, tetapi saya mau eksperimen 1 dulu, eksperimen 2 nanti saja.”
+
+Pengguna melampirkan diagram Eksperimen A dengan input PRD.md dan tautan materi dosen. Konteks tugas sebelumnya adalah perbaikan pencarian UMM Institutional Repository.
+
+## Dasar pengerjaan
+
+- Platform: Codex, pada chat ini.
+- Input kebutuhan produk: hanya `PRD.md`, hasil ekstraksi PRD WS 8 milik pengguna. Isi substantif dipertahankan, termasuk penomoran UX01–UX06 dan prioritasnya.
+- Materi dosen dipakai untuk memahami metode eksperimen. PRD kalender tugas di Drive terbaca saat identifikasi sumber; isinya tidak dipakai sebagai kebutuhan aplikasi ini.
+- Dokumen UX-SPEC, DESIGN-SYSTEM, INTERACTION-SPEC, ACCEPTANCE-CRITERIA, dan AGENTS dari Drive tidak dibaca dan tidak dipakai.
+- Riwayat chat mengandung konteks WS sebelumnya. Karena itu eksperimen ini tidak diklaim sebagai sesi model yang benar-benar tanpa konteks terdahulu.
+- Eksperimen 2 belum dikerjakan.
+
+## Prompt operasional baseline
+
+Bangun aplikasi web berdasarkan PRD.md. Implementasikan kebutuhan dan cakupan dalam PRD tersebut. Catat keputusan implementasi, perubahan, dan hasil pemeriksaan. Berikan aplikasi yang bisa dicoba serta kode sumbernya.
+
+## Iterasi 0 — Persiapan
+
+Menyalin PRD Word menjadi teks Markdown tanpa menambah kebutuhan produk, menyimpan asal dan hash sumber, membuat Git repository terpisah, serta menyiapkan hosting privat.
+
+## Iterasi 1 — Implementasi awal
+
+Keputusan teknis agen: HTML, CSS, dan JavaScript tanpa framework; data contoh lokal; halaman awal, hasil, pencarian lanjutan, serta detail. Pilihan tampilan dan kolom pencarian merupakan keputusan implementasi agen, bukan tambahan spesifikasi dari Eksperimen 2. Data contoh dipakai karena akses server serta algoritma pencarian UMM berada di luar cakupan PRD.
+
+Catatan perbaikan dan hasil pemeriksaan ditambahkan setelah pelaksanaan. Penilaian pengguna tanpa arahan belum dilakukan; hasil pemeriksaan teknis tidak menggantikan uji tersebut.
