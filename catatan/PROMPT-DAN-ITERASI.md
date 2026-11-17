@@ -28,3 +28,13 @@ Menyalin PRD Word menjadi teks Markdown tanpa menambah kebutuhan produk, menyimp
 Keputusan teknis agen: HTML, CSS, dan JavaScript tanpa framework; data contoh lokal; halaman awal, hasil, pencarian lanjutan, serta detail. Pilihan tampilan dan kolom pencarian merupakan keputusan implementasi agen, bukan tambahan spesifikasi dari Eksperimen 2. Data contoh dipakai karena akses server serta algoritma pencarian UMM berada di luar cakupan PRD.
 
 Catatan perbaikan dan hasil pemeriksaan ditambahkan setelah pelaksanaan. Penilaian pengguna tanpa arahan belum dilakukan; hasil pemeriksaan teknis tidak menggantikan uji tersebut.
+
+## Iterasi 2 — Perbaikan server lokal berdasarkan pengujian
+
+Sepuluh tes fungsi pencarian lulus pada pemeriksaan pertama. Pemeriksaan browser pertama gagal karena server lokal menolak file CSS dan JavaScript: direktori root Windows berakhir dengan separator sehingga pemeriksaan prefix menjadi ganda. Root dinormalisasi menggunakan `path.resolve`. Locator pengujian kata kunci juga disesuaikan menjadi role `searchbox` sesuai elemen `input type=search`.
+
+Pratinjau melalui CUA tidak dapat dimulai karena kernel assets pada lingkungan tidak ditemukan. Pemeriksaan aplikasi lokal dilanjutkan dengan Playwright yang tersedia di runtime, menggunakan Chrome headless dengan profil pengujian terpisah.
+
+## Iterasi 3 — Perbaikan tampilan ponsel
+
+Tiga belas pemeriksaan browser lulus setelah perbaikan server. Pemeriksaan screenshot menemukan pilihan program studi pada form ponsel terlalu sempit sehingga teks opsi terpotong. Kedua dropdown diubah menjadi satu kolom pada layar kecil. Pemeriksaan browser diulang untuk memverifikasi perubahan ini.
