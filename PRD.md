@@ -2,9 +2,11 @@
 
 Perbaikan Pencarian UMM Institutional Repository
 
-**Versi:** 1.1  
-**Eksperimen:** 1 / A, PRD Only  
-**Tanggal revisi:** 17 November 2026
+**Versi:** 1.2
+
+**Eksperimen:** 1 / A, PRD Only
+
+**Tanggal revisi:** 6 Desember 2026
 
 ## Tujuan dan pengguna
 
@@ -94,6 +96,16 @@ WS 3 User dan Stakeholder, WS 5 User Interview versi revisi, WS 6 Empathy Map da
 
 **Kriteria penerimaan.** Pengguna dapat memilih tindakan yang sesuai skenario pada halaman hasil tanpa mencoba menu yang tidak terkait atau meminta arahan.
 
+### UX07 Dashboard
+
+**Prioritas.** P2, ditambahkan atas permintaan pengguna setelah rilis 1.1.
+
+**Kebutuhan pengguna.** Pengguna ingin melihat ringkasan koleksi dan membuka dokumentasi eksperimen dari satu halaman.
+
+**Fungsi yang diusulkan.** Menu **Dashboard** membuka halaman dengan jumlah karya contoh, jumlah program studi, rentang tahun, dan jumlah karya per jenis. Jenis karya dapat dipilih untuk membuka hasil dengan filter yang sesuai. Sediakan akses ke Koleksi, Advanced Search, dan PRD versi berjalan di GitHub. Tautan Change log dan Hasil pengujian berada di area riwayat pengerjaan.
+
+**Kriteria penerimaan.** Ringkasan sesuai dengan data contoh, navigasi dan tautan dokumen dapat dipakai dengan keyboard, serta tampilan terbaca pada lebar 320 px. Bagian dokumen masukan menampilkan satu PRD.
+
 ## Ketentuan label dan font
 
 Bagian pencarian dengan kriteria tambahan menggunakan label **Advanced Search** pada navigasi, tautan, tombol akses, breadcrumb, dan judul bagiannya. Label ini menggantikan Pencarian lanjutan. Tindakan **Cari**, **Terapkan pencarian**, **Ubah kriteria**, dan **Lihat detail** tetap memakai istilah tersebut.
@@ -102,6 +114,6 @@ Seluruh teks antarmuka menggunakan **DM Sans**, termasuk judul beranda, judul ba
 
 ## Batas implementasi Eksperimen 1
 
-Hasil berupa prototipe web untuk mencoba halaman awal, hasil pencarian, Advanced Search, dan detail karya. Koleksi prototipe menggunakan data contoh yang diberi penanda; tidak mengklaim terhubung dengan database UMM atau menyediakan berkas karya asli.
+Hasil berupa prototipe web dengan beranda, Dashboard, hasil pencarian, Advanced Search, dan detail karya. Koleksi menggunakan data contoh yang diberi penanda.
 
-Dokumen ini menjadi satu dokumen kebutuhan produk untuk Eksperimen 1. Revisi versi 1.1 mempertahankan enam kebutuhan UX01–UX06 dan menambahkan arahan label serta font yang diminta pengguna. Dokumen spesifikasi Eksperimen 2 tidak digunakan.
+PRD ini menjadi satu-satunya dokumen masukan untuk Eksperimen 1. Tag `eksperimen-1-v1.1` memuat rilis pembanding dengan kebutuhan UX01–UX06. UX07 berlaku mulai revisi 1.2.
