@@ -1,13 +1,16 @@
 # Eksperimen 1 Pencarian Repository UMM
 
-Aplikasi baseline berdasarkan PRD WS 8 untuk mempermudah pencarian referensi pada UMM Institutional Repository. `PRD.md` versi 1.1 menjadi dokumen kebutuhan produk dan mencakup revisi label Advanced Search serta font DM Sans yang diminta pengguna. Eksperimen 2 belum dibuat.
+Aplikasi baseline berdasarkan PRD WS 8 untuk mempermudah pencarian referensi pada UMM Institutional Repository. `PRD.md` versi 1.2 mencakup Dashboard, Advanced Search, dan tipografi DM Sans.
 
 - Repository: https://github.com/mecaaww/rekayasa-interaksi-eksperimen-1-umm
 - Hosting privat: https://marsya-repository-umm-eksperimen-1.teal-pony-8760.chatgpt.site
+- [Dashboard di demo](https://marsya-repository-umm-eksperimen-1.teal-pony-8760.chatgpt.site/#/dashboard)
 - Hasil pemeriksaan: [catatan/HASIL-EKSPERIMEN.md](catatan/HASIL-EKSPERIMEN.md)
 - Riwayat prompt dan iterasi: [catatan/PROMPT-DAN-ITERASI.md](catatan/PROMPT-DAN-ITERASI.md)
 
 ## Yang bisa dicoba
+
+Buka **Dashboard** untuk melihat ringkasan koleksi contoh. Pilih jenis karya untuk membuka hasil yang sudah terfilter. Di bagian **Dokumen masukan**, buka PRD untuk melihat kebutuhan Eksperimen 1 dan Change log untuk menelusuri revisinya.
 
 1. Cari `usability` dari beranda. Empat karya contoh akan muncul.
 2. Ganti kata kunci menjadi `machine learning` langsung di halaman hasil. Satu karya akan muncul.

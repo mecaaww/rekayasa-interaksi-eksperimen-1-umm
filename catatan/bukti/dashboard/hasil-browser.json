@@ -1,0 +1,25 @@
+{
+  "checkedAt": "2026-12-06T16:04:18.839Z",
+  "browser": "158.0.8127.108",
+  "checks": [
+    "UX02: pencarian awal menghasilkan 4 karya untuk usability",
+    "UX01 + UX05: mencari ulang dengan Enter dari halaman hasil memperbarui hasil dan konteks",
+    "UX03: tujuh kolom memiliki label opsional dan petunjuk tetap terlihat saat diisi",
+    "UX04: gabungan penulis, tahun, jenis, dan program diterapkan",
+    "Kriteria pencarian bertahan setelah reload",
+    "UX06: detail karya terbuka dan kembali ke hasil dengan kriteria tetap utuh",
+    "Rentang tahun terbalik ditolak dengan pesan di kolom yang sesuai",
+    "Reset isian dan terapkan mengembalikan seluruh koleksi",
+    "Hasil kosong menyediakan arah pencarian berikutnya",
+    "Masukan HTML ditampilkan sebagai teks, tidak dieksekusi",
+    "Empat halaman pada layar 390px tidak memiliki overflow horizontal",
+    "Form pencarian lanjutan tetap muat pada layar 320px",
+    "UX07: navigasi Dashboard aktif dan satu dokumen masukan mengarah ke PRD Eksperimen 1",
+    "UX07: ringkasan sesuai dataset dan pilihan Artikel membuka tiga hasil terfilter",
+    "UX07: kembali dan muat ulang berfungsi serta Dashboard muat pada layar 320px",
+    "Tidak ada exception JavaScript selama alur pengujian"
+  ],
+  "pass": 16,
+  "failures": [],
+  "scope": "Pemeriksaan otomatis teknis, bukan uji pengguna"
+}

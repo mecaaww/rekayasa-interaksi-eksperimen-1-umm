@@ -46,3 +46,11 @@ Permintaan: mengganti label menjadi Advanced Search, menyamakan font dengan judu
 Font referensi di kode aplikasi adalah DM Sans. Label akses, navigasi, dan breadcrumb diganti menjadi Advanced Search. Font judul besar dan detail disamakan menjadi DM Sans; ukuran judul disesuaikan agar tetap muat. PRD.md ditata sebagai Markdown dan memuat ketentuan label serta font tersebut. Revisi dicatat sebagai versi 1.1; baseline awal tetap tersedia pada tag eksperimen-1-v1. Ini adalah revisi Eksperimen 1, bukan pelaksanaan Eksperimen 2.
 
 Validasi revisi: 13 pemeriksaan browser kembali lulus. Font DM Sans terkonfirmasi termuat pada empat halaman dan tidak ada label akses lama pada navigasi, tombol, breadcrumb, atau judul bagian. Screenshot desktop dan ponsel telah diperbarui serta diperiksa. Hasil khusus label/font tersimpan pada verifikasi-revisi.json.
+
+## Iterasi 5 Dashboard · 6 Desember 2026
+
+Pengguna meminta menu Dashboard pada kedua eksperimen dengan dokumentasi yang sesuai. PRD versi 1.2 mencatat UX07 sebelum kode ditambahkan.
+
+Menu Dashboard membuka ringkasan yang dihitung dari koleksi contoh dan memberi tautan hasil berdasarkan jenis karya. Bagian Dokumen masukan menautkan PRD. Change log dan Hasil pengujian tersedia di bagian bawah panel dokumen. Pemeriksaan baru mencakup keyboard, navigasi kembali dan muat ulang, filter Artikel, dan tampilan ponsel.
+
+Rilis pembanding tetap dapat dibuka lewat tag `eksperimen-1-v1.1`. Bukti dashboard disimpan di [bukti/dashboard](bukti/dashboard).

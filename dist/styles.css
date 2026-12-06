@@ -7,3 +7,66 @@
 @media(max-width:760px){.field-grid:has(select){grid-template-columns:1fr;gap:0}}
 @media(max-width:380px){.container{padding-left:16px;padding-right:16px}.topline span:last-child{max-width:112px;text-align:right}.hero h1{font-size:35px}.search-control>svg{display:none}.search-control input{padding-left:6px}.field-grid{grid-template-columns:1fr;gap:0}nav{gap:14px;font-size:10px}.results-aside{grid-template-columns:1fr}.results-aside .button{justify-self:start}}
 @media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
+
+.header nav { flex-wrap: wrap; }
+.header nav a { white-space: nowrap; }
+.dashboard-banner { background: var(--cream); border-bottom: 1px solid var(--border); }
+.dashboard-intro { padding-top: 2.5rem; padding-bottom: 2rem; }
+.dashboard-context { color: var(--red); font-size: .875rem; font-weight: 650; margin-bottom: .6rem; }
+.dashboard-heading { display: flex; align-items: end; flex-wrap: wrap; justify-content: space-between; gap: 1rem 2rem; }
+.dashboard-heading h1 { font: 650 clamp(2rem, 4vw, 2.75rem)/1.16 var(--sans); letter-spacing: -.03em; }
+.dashboard-heading p { color: var(--muted); font-size: 1rem; margin-top: .65rem; }
+.dashboard-actions { display: flex; flex-wrap: wrap; gap: .65rem; }
+.dashboard-actions .button { display: inline-flex; min-height: 44px; align-items: center; justify-content: center; font-size: .875rem; }
+.dashboard-stats { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .9rem; margin: 1.75rem 0 0; }
+.dashboard-stats > div { background: var(--white); border: 1px solid var(--border); border-radius: 8px; padding: 1rem 1.2rem; min-width: 0; }
+.dashboard-stats dt { color: var(--muted); font-size: .875rem; }
+.dashboard-stats dd { margin: .3rem 0 0; font-size: clamp(1.55rem, 3vw, 2.15rem); font-weight: 650; line-height: 1.2; }
+.dashboard-content { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); align-items: start; gap: 1.25rem; padding-top: 2rem; padding-bottom: 3rem; }
+.dashboard-panel { border: 1px solid var(--border); border-radius: 8px; padding: clamp(1rem, 3vw, 1.5rem); }
+.dashboard-panel h2 { font-size: 1.25rem; font-weight: 650; line-height: 1.35; }
+.dashboard-panel > p { color: var(--muted); font-size: 1rem; margin-top: .4rem; }
+.dashboard-types,.dashboard-docs { list-style: none; padding: 0; margin: 1.2rem 0 0; }
+.dashboard-types li + li { border-top: 1px solid var(--border); }
+.dashboard-type {
+  min-height: 58px;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: .35rem .75rem;
+  align-content: center;
+  padding: .7rem 0;
+  font-size: .875rem;
+  font-weight: 600;
+}
+.dashboard-type > span:nth-child(2) { color: var(--muted); font-weight: 450; }
+.dashboard-track { grid-column: 1 / -1; height: 5px; border-radius: 5px; background: var(--cream); }
+.dashboard-track > span { display: block; height: 100%; border-radius: inherit; background: var(--red); }
+.dashboard-document {
+  background: var(--cream);
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  padding: .9rem;
+  display: flex;
+  gap: .75rem;
+  align-items: start;
+  justify-content: space-between;
+}
+.dashboard-document:hover { border-color: var(--red); }
+.dashboard-document strong { display: block; font-size: .95rem; }
+.dashboard-document > span:first-child > span { display: block; color: var(--muted); font-size: .875rem; margin-top: .25rem; }
+.dashboard-source { color: var(--red); font-size: .875rem; font-weight: 550; }
+.dashboard-related { display: flex; gap: .25rem 1.2rem; flex-wrap: wrap; margin-top: .75rem; }
+.dashboard-related a { color: var(--red); font-size: .875rem; min-height: 44px; display: inline-flex; align-items: center; text-decoration: underline; text-underline-offset: .2em; }
+@media (max-width: 760px) {
+  .header nav { gap: .25rem .5rem; font-size: .75rem; }
+  .header nav a { display: flex; align-items: center; min-height: 44px; }
+  .header nav span { margin-left: 4px; }
+  .dashboard-content { grid-template-columns: minmax(0, 1fr); }
+}
+@media (max-width: 480px) {
+  .dashboard-intro { padding-top: 1.65rem; }
+  .dashboard-actions .button { padding-inline: .875rem; }
+  .dashboard-stats { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .6rem; }
+  .dashboard-stats > div { padding: .75rem .85rem; }
+  .dashboard-stats > div:last-child { grid-column: 1 / -1; }
+}

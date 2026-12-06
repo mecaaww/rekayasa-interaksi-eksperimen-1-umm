@@ -67,3 +67,9 @@ Atas permintaan pengguna, seluruh label akses fitur diubah menjadi Advanced Sear
 Bukti screenshot diperbarui mengikuti versi 1.1. Riwayat bukti versi awal tetap tersedia melalui Git. Durasi pada waktu-pengerjaan.json merupakan durasi versi awal; waktu revisi dicatat terpisah di provenance.json dan histori Git.
 
 Pada versi 1.1, 13 pemeriksaan browser kembali lulus. Pemeriksaan tambahan atas empat halaman mengonfirmasi DM Sans termuat dan label Advanced Search digunakan pada akses fitur. Hasilnya disimpan di verifikasi-revisi.json. Tes logika pencarian sebelumnya tetap relevan karena fungsi pencarian tidak berubah pada revisi ini.
+
+## Pemeriksaan Dashboard versi 1.2
+
+Pada 6 Desember 2026, 10 tes logika dan 16 pemeriksaan browser lulus. Tiga skenario tambahan memeriksa UX07. Dashboard membuka satu PRD, menampilkan 12 karya dari 6 program studi dalam rentang 2022–2025, dan menampilkan 3 hasil saat jenis Artikel dipilih. Navigasi kembali, muat ulang, dan akses keyboard diperiksa. Tampilan tidak melampaui lebar layar pada 320, 390, dan 768 px.
+
+[Hasil browser](bukti/dashboard/hasil-browser.json) · [Dashboard desktop](bukti/dashboard/dashboard-desktop.png) · [Dashboard ponsel 320 px](bukti/dashboard/dashboard-320.png)

@@ -9,12 +9,14 @@ const page = await browser.newPage({viewport:{width:1440,height:1040},deviceScal
 const checks=[];
 const failures=[];
 page.on('pageerror', error=>failures.push(error.message));
-const out=path.resolve('catatan/bukti');
+const base = process.env.BASE_URL || 'http://127.0.0.1:4173/';
+const go = route => page.goto(new URL(route, base).href, {waitUntil:'networkidle'});
+const out=path.resolve(process.env.BROWSER_EVIDENCE_DIR || 'catatan/bukti');
 await mkdir(out,{recursive:true});
 const check=(name)=>{checks.push(name);console.log('PASS '+name);};
 const screenshot=async name=>{await page.screenshot({path:path.join(out,name+'.png'),fullPage:true});};
 try {
-  await page.goto(process.env.BASE_URL || 'http://127.0.0.1:4173', {waitUntil:'networkidle'});
+  await go('#/');
   await screenshot('01-beranda-desktop');
   await page.getByRole('searchbox',{name:'Kata kunci',exact:true}).fill('usability');
   await page.getByRole('button',{name:'Cari',exact:true}).click();
@@ -75,18 +77,54 @@ try {
   assert.ok((await page.locator('.criteria-list').innerText()).includes('<img'));
   check('Masukan HTML ditampilkan sebagai teks, tidak dieksekusi');
   await page.setViewportSize({width:390,height:844});
-  await page.goto('http://127.0.0.1:4173/#/',{waitUntil:'networkidle'});
   for (const [route,name] of [['#/','06-beranda-mobile'],['#/hasil?q=usability','07-hasil-mobile'],['#/lanjutan?q=usability','08-lanjutan-mobile'],['#/karya/demo-01?q=usability','09-detail-mobile']]) {
-    await page.goto('http://127.0.0.1:4173/'+route,{waitUntil:'networkidle'});
+    await go(route);
     await screenshot(name);
     const overflow=await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth);
     assert.equal(overflow,false,name+' horizontal overflow');
   }
   check('Empat halaman pada layar 390px tidak memiliki overflow horizontal');
   await page.setViewportSize({width:320,height:780});
-  await page.goto('http://127.0.0.1:4173/#/lanjutan',{waitUntil:'networkidle'});
+  await go('#/lanjutan');
   assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth),false);
   check('Form pencarian lanjutan tetap muat pada layar 320px');
+  await page.setViewportSize({width:1440,height:1040});
+  await go('#/');
+  const dashboardLink = page.getByRole('navigation', {name:'Navigasi utama'}).getByRole('link', {name:'Dashboard',exact:true});
+  await dashboardLink.focus();
+  await page.keyboard.press('Enter');
+  const dashboardHeading = page.getByRole('heading', {name:'Dashboard',exact:true});
+  await dashboardHeading.waitFor();
+  assert.equal(await dashboardLink.getAttribute('aria-current'),'page');
+  assert.equal(await page.locator('#main').evaluate(el => el === document.activeElement),true);
+  assert.deepEqual(await page.locator('.dashboard-docs a').evaluateAll(links => links.map(a => a.href)), [
+    'https://github.com/mecaaww/rekayasa-interaksi-eksperimen-1-umm/blob/main/PRD.md',
+  ]);
+  await screenshot('dashboard-desktop');
+  check('UX07: navigasi Dashboard aktif dan satu dokumen masukan mengarah ke PRD Eksperimen 1');
+
+  assert.deepEqual(await page.locator('.dashboard-stats dd').allTextContents(), ['12', '6', '2022–2025']);
+  await page.getByRole('link', {name:'Artikel 3 karya'}).click();
+  await page.getByRole('heading', {name:'3 hasil ditemukan'}).waitFor();
+  assert.equal(new URLSearchParams(new URL(page.url()).hash.split('?')[1]).get('type'),'Artikel');
+  assert.deepEqual(await page.locator('.record-meta span:first-child').allTextContents(), ['Artikel','Artikel','Artikel']);
+  check('UX07: ringkasan sesuai dataset dan pilihan Artikel membuka tiga hasil terfilter');
+
+  await page.goBack();
+  await dashboardHeading.waitFor();
+  for (const width of [768,390,320]) {
+    await page.setViewportSize({width,height:900});
+    assert.equal(await page.evaluate(() => document.documentElement.scrollWidth > innerWidth),false);
+  }
+  await page.reload({waitUntil:'networkidle'});
+  await dashboardHeading.waitFor();
+  await page.keyboard.press('Tab');
+  await page.keyboard.press('Enter');
+  assert.equal(new URL(page.url()).hash,'#/dashboard');
+  assert.equal(await page.locator('#main').evaluate(el => el === document.activeElement),true);
+  await page.evaluate(() => window.scrollTo(0,0));
+  await screenshot('dashboard-320');
+  check('UX07: kembali dan muat ulang berfungsi serta Dashboard muat pada layar 320px');
   assert.deepEqual(failures,[]);
   check('Tidak ada exception JavaScript selama alur pengujian');
   await writeFile(path.join(out,'hasil-browser.json'),JSON.stringify({checkedAt:new Date().toISOString(),browser:await browser.version(),checks,pass:checks.length,failures,scope:'Pemeriksaan otomatis teknis, bukan uji pengguna'},null,2));

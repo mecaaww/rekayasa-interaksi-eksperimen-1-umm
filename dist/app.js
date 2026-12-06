@@ -26,6 +26,70 @@ function recordCard(r, c) {
 function homePage() {
   return `<section class="hero"><div class="container hero-inner"><div class="eyebrow"><span></span> RUANG TEMU ILMU DAN GAGASAN</div><h1>Referensi untuk<br><em>langkah berikutnya.</em></h1><p class="hero-description">Telusuri karya ilmiah, temukan perspektif baru,<br class="desktop-break"> dan mulai perjalanan risetmu di sini.</p><div class="home-search">${searchForm({}, true)}</div><div class="hero-bottom"><span>${icon('book', 18)} Skripsi, tesis, dan artikel ilmiah</span><a href="#/hasil">Jelajahi semua koleksi ${icon('arrow', 17)}</a></div></div><div class="hero-art" aria-hidden="true"><div class="orbit orbit-one"></div><div class="orbit orbit-two"></div><div class="art-book book-one"></div><div class="art-book book-two"></div><div class="art-book book-three"></div><span class="art-caption">PENGETAHUAN<br>TERUS BERTUMBUH.</span></div></section><section class="container collection-section"><div class="section-heading"><div><div class="eyebrow">JELAJAHI KOLEKSI</div><h2>Mulai dari bidangmu</h2></div><p>Pilih bidang untuk menemukan referensi yang relevan.</p></div><div class="discipline-grid">${[['Informatika','01','Sistem, teknologi, dan pengalaman pengguna'],['Ilmu Komunikasi','02','Media, komunikasi, dan masyarakat'],['Pendidikan Bahasa Indonesia','03','Bahasa, literasi, dan pembelajaran']].map(([program, num, description]) => `<a class="discipline" href="${escape(url('/hasil', {program}))}"><span class="discipline-number">${num}</span><h3>${program}</h3><p>${description}</p><span class="discipline-arrow">${icon('arrow', 21)}</span></a>`).join('')}</div><div class="demo-note">${icon('info', 17)} <span>Koleksi pada prototipe ini berisi ${records.length} karya fiktif untuk mencoba alur pencarian.</span></div></section>`;
 }
+function dashboardPage() {
+  const github = 'https://github.com/mecaaww/rekayasa-interaksi-eksperimen-1-umm/blob/main';
+  const programCount = new Set(records.map(record => record.program)).size;
+  const years = records.map(record => record.year);
+  const firstYear = Math.min(...years);
+  const lastYear = Math.max(...years);
+  const period = !years.length ? 'Belum ada' : firstYear === lastYear ? firstYear : `${firstYear}–${lastYear}`;
+  const byType = new Map();
+  for (const record of records) {
+    byType.set(record.type, (byType.get(record.type) || 0) + 1);
+  }
+  const typeList = [...byType].sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0], 'id'));
+  return `
+    <section class="dashboard-banner">
+      <div class="container dashboard-intro">
+        <p class="dashboard-context">Eksperimen 1 · PRD Only</p>
+        <div class="dashboard-heading">
+          <div><h1>Dashboard</h1><p>Jelajahi koleksi contoh dan buka dokumentasi eksperimen.</p></div>
+          <div class="dashboard-actions">
+            <a class="button primary" href="#/hasil">Lihat koleksi</a>
+            <a class="button secondary" href="#/lanjutan">Advanced Search</a>
+          </div>
+        </div>
+        <dl class="dashboard-stats">
+          <div><dt>Karya contoh</dt><dd>${records.length}</dd></div>
+          <div><dt>Program studi</dt><dd>${programCount}</dd></div>
+          <div><dt>Tahun terbit</dt><dd>${period}</dd></div>
+        </dl>
+      </div>
+    </section>
+    <div class="container dashboard-content">
+      <section class="dashboard-panel" aria-labelledby="dashboard-types">
+        <h2 id="dashboard-types">Koleksi per jenis</h2>
+        <p>Pilih jenis karya untuk melihat hasilnya.</p>
+        <ul class="dashboard-types">
+          ${typeList.map(([type, count]) => `
+            <li>
+              <a href="${escape(url('/hasil', { type }))}" class="dashboard-type">
+                <span>${escape(type)}</span><span>${count} karya</span>
+                <span class="dashboard-track" aria-hidden="true">
+                  <span style="width:${100 * count / records.length}%"></span>
+                </span>
+              </a>
+            </li>`).join('')}
+        </ul>
+      </section>
+      <section class="dashboard-panel" aria-labelledby="dashboard-docs">
+        <h2 id="dashboard-docs">Dokumen masukan</h2>
+        <p>Satu PRD menjadi acuan kebutuhan Eksperimen 1.</p>
+        <ul class="dashboard-docs">
+          <li>
+            <a class="dashboard-document" href="${github}/PRD.md">
+              <span><strong>PRD.md</strong><span>Kebutuhan pengguna, cakupan, dan kriteria penerimaan.</span></span>
+              <span class="dashboard-source">GitHub</span>
+            </a>
+          </li>
+        </ul>
+        <div class="dashboard-related">
+          <a href="${github}/catatan/PROMPT-DAN-ITERASI.md">Change log</a>
+          <a href="${github}/catatan/HASIL-EKSPERIMEN.md">Hasil pengujian</a>
+        </div>
+      </section>
+    </div>`;
+}
 function resultsPage(c) {
   const results = searchRecords(records, c);
   return `<section class="search-band"><div class="container"><div class="breadcrumb"><a href="#/">Beranda</a><span>/</span><span>Hasil pencarian</span></div>${searchForm(c)}</div></section><div class="container results-layout"><aside class="results-aside"><div class="aside-label">PENCARIAN ANDA</div><h2>Temukan yang<br>lebih relevan.</h2><p>Persempit hasil dengan judul, penulis, tahun, atau program studi.</p><a class="button secondary" href="${escape(url('/lanjutan', c))}">${icon('filter', 18)} Advanced Search</a><div class="aside-note">${icon('info', 18)}<p>Kamu bisa mengganti kata kunci langsung di halaman ini.</p></div></aside><section class="results-main" aria-labelledby="results-heading"><div class="results-heading"><div><div class="eyebrow">KOLEKSI ILMIAH</div><h1 id="results-heading">${results.length} hasil ditemukan</h1></div><span class="sort-note">Tahun terbaru lebih dulu</span></div><div class="criteria-box"><div class="criteria-header"><strong>Kriteria aktif</strong><a href="${escape(url('/lanjutan', c))}">Ubah kriteria</a></div><div class="criteria-list">${summary(c)}</div>${Object.values(c).some(Boolean) ? '<a class="clear-link" href="#/hasil">Hapus semua kriteria</a>' : ''}</div>${results.length ? `<div class="records">${results.map(r => recordCard(r, c)).join('')}</div><div class="results-end">Menampilkan ${results.length} dari ${results.length} hasil · Data contoh</div>` : `<div class="empty-state"><div class="empty-icon">${icon('search', 32)}</div><h2>Belum ada karya yang sesuai</h2><p>Coba kata kunci yang lebih umum, periksa ejaan,<br>atau kurangi kriteria pencarian.</p><div class="empty-actions"><a class="button primary" href="${escape(url('/lanjutan', c))}">Ubah kriteria</a><a class="button secondary" href="#/hasil">Lihat semua koleksi</a></div></div>`}</section></div>`;
@@ -47,11 +111,23 @@ function detailPage(id, c) {
 }
 function render() {
   const { path, criteria } = readRoute(location.hash);
-  const page = path === '/' ? 'home' : path === '/lanjutan' ? 'advanced' : 'results';
+  const page = { '/': 'home', '/dashboard': 'dashboard', '/lanjutan': 'advanced' }[path] || 'results';
   document.querySelectorAll('[data-nav]').forEach(a => {
     if (a.dataset.nav === page) a.setAttribute('aria-current','page'); else a.removeAttribute('aria-current');
   });
-  main.innerHTML = path === '/' ? homePage() : path === '/lanjutan' ? advancedPage(criteria) : path.startsWith('/karya/') ? detailPage(path.slice(7), criteria) : path === '/hasil' ? resultsPage(criteria) : '<div class="container not-found"><h1>Halaman tidak ditemukan</h1><a class="button primary" href="#/">Kembali ke beranda</a></div>';
+  if (path === '/') {
+    main.innerHTML = homePage();
+  } else if (path === '/dashboard') {
+    main.innerHTML = dashboardPage();
+  } else if (path === '/lanjutan') {
+    main.innerHTML = advancedPage(criteria);
+  } else if (path.startsWith('/karya/')) {
+    main.innerHTML = detailPage(path.slice(7), criteria);
+  } else if (path === '/hasil') {
+    main.innerHTML = resultsPage(criteria);
+  } else {
+    main.innerHTML = '<div class="container not-found"><h1>Halaman tidak ditemukan</h1><a class="button primary" href="#/">Kembali ke beranda</a></div>';
+  }
   const title = main.querySelector('h1')?.textContent || 'Repository';
   document.title = `${title} — UMM Repository`;
   document.getElementById('announcement').textContent = path === '/hasil' ? `${searchRecords(records, criteria).length} hasil pencarian ditemukan.` : title;
@@ -86,4 +162,8 @@ function render() {
   window.scrollTo(0,0);
 }
 window.addEventListener('hashchange', () => { render(); main.focus({preventScroll:true}); });
+document.querySelector('.skip-link').addEventListener('click', event => {
+  event.preventDefault();
+  main.focus();
+});
 render();
