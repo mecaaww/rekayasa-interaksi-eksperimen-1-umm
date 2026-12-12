@@ -6,6 +6,8 @@ Semua perubahan penting pada Eksperimen 1 (PRD Only) dicatat di sini, dari yang 
 
 Tidak ada perubahan pada kode aplikasi. Versi aplikasi tetap 1.1.0.
 
+Pembaruan dokumentasi dan deployment ini dikerjakan dengan Claude (Claude Code), sehingga commit-nya mencantumkan Claude sebagai co-author. Aplikasi dan PRD versi 1.0–1.1 dibuat dengan Codex pada 17 November 2026, sesuai [catatan iterasi](catatan/PROMPT-DAN-ITERASI.md). Hasil eksperimen tidak berubah.
+
 ### Ditambahkan
 
 - `CHANGELOG.md` ini, disusun dari riwayat commit dan catatan iterasi.
