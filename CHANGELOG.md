@@ -2,6 +2,21 @@
 
 Semua perubahan penting pada Eksperimen 1 (PRD Only) dicatat di sini, dari yang terbaru. Format mengikuti [Keep a Changelog](https://keepachangelog.com/id-ID/1.1.0/). Catatan lengkap setiap iterasi ada di [catatan/PROMPT-DAN-ITERASI.md](catatan/PROMPT-DAN-ITERASI.md), dan hasil pemeriksaan di [catatan/HASIL-EKSPERIMEN.md](catatan/HASIL-EKSPERIMEN.md).
 
+## Riwayat update
+
+Tanggal dan jam diambil dari waktu commit Git, dalam WIB (UTC+7). Rinciannya ada di bagian versi di bawah tabel.
+
+| Tanggal | Jam | Commit | Versi | Isi update |
+| --- | --- | --- | --- | --- |
+| 17 Nov 2026 | 18.44 | `eb51373` | 1.0 | PRD.md disiapkan sebagai satu-satunya input, asal dan hash sumber dicatat |
+| 17 Nov 2026 | 18.50 | `e2f76e9` | 1.0 | Aplikasi baseline (beranda, hasil, pencarian lanjutan, detail) dan 10 tes |
+| 17 Nov 2026 | 18.56 | `8484ad7` | 1.0, tag `eksperimen-1-v1` | Perbaikan server di Windows dan form di ponsel; README, laporan, dan bukti browser |
+| 17 Nov 2026 | 19.14 | `27d247a` | 1.1, tag `eksperimen-1-v1.1` | Label Advanced Search, font DM Sans, dan PRD versi 1.1 |
+| 12 Des 2026 | 10.10 | `358a6c1` | Dokumentasi progres | README berisi PRD lengkap, CHANGELOG dibuat |
+| 12 Des 2026 | 10.11 | `98f0dc1` (branch `gh-pages`) | Dokumentasi progres | Deployment publik ke GitHub Pages |
+| 12 Des 2026 | 10.16 | `d743c06` | Dokumentasi progres | Keterangan AI yang dipakai untuk pembaruan dokumentasi |
+| 12 Des 2026 | 10.20 | – | Dokumentasi progres | Tabel riwayat update ini |
+
 ## [Dokumentasi progres] – 2026-12-12
 
 Tidak ada perubahan pada kode aplikasi. Versi aplikasi tetap 1.1.0.
