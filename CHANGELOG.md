@@ -21,6 +21,15 @@ Tanggal dan jam diambil dari waktu commit Git, dalam WIB (UTC+7). Rinciannya ada
 | 17 Des 2026 | 15.51 | `a13ec18` | Sinkronisasi | Update Dashboard 6 Desember digabung dengan dokumentasi 12 Desember; README disusun ulang dari PRD versi 1.2 |
 | 17 Des 2026 | 15.52 | `28af30e` (branch `gh-pages`) | Sinkronisasi | GitHub Pages diperbarui ke versi 1.2 yang memuat Dashboard |
 | 17 Des 2026 | 16.17 | – | Sinkronisasi | Baris 17 Desember pada tabel ini |
+| 18 Des 2026 | 20.22 | – | Sinkronisasi | Branch `main` disamakan dengan versi terbaru sehingga link repository menampilkan versi yang sama dengan website; baris ini ditambahkan |
+
+## [Sinkronisasi] – 2026-12-18
+
+Tidak ada perubahan pada kode aplikasi. Pembaruan ini dikerjakan dengan Claude (Claude Code).
+
+### Diubah
+
+- Branch `main` disamakan dengan branch `final/sinkron-dashboard` secara fast-forward, tanpa menulis ulang riwayat commit. Link repository kini langsung menampilkan versi 1.2 yang sama dengan website.
 
 ## [Sinkronisasi] – 2026-12-17
 
