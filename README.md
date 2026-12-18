@@ -1,5 +1,12 @@
 # Eksperimen 1: PRD Only
 
+| Identitas | Keterangan |
+| --- | --- |
+| Nama | Rima Marsya Putri Sabrina |
+| NIM | 202310370311425 |
+| Kelas | Rekayasa Interaksi C |
+| Universitas | Universitas Muhammadiyah Malang |
+
 Repository ini berisi prototipe perbaikan pencarian UMM Institutional Repository untuk tugas mata kuliah Rekayasa Interaksi. Pada Eksperimen 1, aplikasi dibangun oleh AI coding agent hanya berdasarkan satu dokumen, yaitu PRD. Hasilnya dibandingkan dengan Eksperimen 2, yang memakai PRD yang sama ditambah dokumen UX Skill.
 
 Versi terbaru adalah versi 1.2. Aplikasi terdiri atas halaman beranda, Dashboard, hasil pencarian, Advanced Search, dan detail karya.

@@ -6,7 +6,8 @@ Dokumen ini mencatat perubahan pada Eksperimen 1 (PRD Only). Catatan disusun dar
 
 | Tanggal | Jam | Commit | Versi | Isi update |
 | --- | --- | --- | --- | --- |
-| 18 Des 2026 | 20.44 | – | Dokumentasi | Penulisan README, CHANGELOG, PRD, dan catatan eksperimen dirapikan |
+| 19 Des 2026 | 04.02 | – | Dokumentasi | Identitas mahasiswa ditambahkan di awal README |
+| 18 Des 2026 | 20.44 | `3d8b3b3` | Dokumentasi | Penulisan README, CHANGELOG, PRD, dan catatan eksperimen dirapikan |
 | 18 Des 2026 | 20.22 | `a3175b0` | Dokumentasi | Branch `main` disamakan dengan versi terbaru |
 | 17 Des 2026 | 16.17 | `8702511` | Dokumentasi | Baris 17 Desember ditambahkan pada tabel ini |
 | 17 Des 2026 | 15.52 | `28af30e` (branch `gh-pages`) | 1.2 | Website di GitHub Pages diperbarui ke versi 1.2 yang memuat Dashboard |
@@ -23,6 +24,14 @@ Dokumen ini mencatat perubahan pada Eksperimen 1 (PRD Only). Catatan disusun dar
 | 17 Nov 2026 | 18.44 | `eb51373` | 1.0 | PRD.md disiapkan sebagai satu-satunya masukan, serta asal dan hash sumbernya dicatat |
 
 Pembaruan dokumentasi 12 Desember dibuat dari salinan di GitHub yang saat itu masih versi 1.1, karena update Dashboard 6 Desember belum di-push. Kedua jalur tersebut baru digabung pada 17 Desember.
+
+## 19 Desember 2026: Identitas Mahasiswa
+
+Tidak ada perubahan pada kode aplikasi maupun website. Pembaruan ini dikerjakan dengan Claude (Claude Code).
+
+### Ditambahkan
+
+- Tabel identitas mahasiswa (nama, NIM, kelas, dan universitas) di awal README.
 
 ## 18 Desember 2026: Perapian Dokumentasi dan Sinkronisasi Branch
 
