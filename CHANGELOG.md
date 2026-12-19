@@ -6,21 +6,22 @@ Dokumen ini mencatat perubahan pada Eksperimen 1 (PRD Only). Catatan disusun dar
 
 | Tanggal | Jam | Commit | Versi | Isi update |
 | --- | --- | --- | --- | --- |
-| 19 Des 2026 | 09.08 | – | Dokumentasi | Hasil uji usability Worksheet 13 dengan tiga responden ditambahkan |
+| 19 Des 2026 | 09.25 | – | Dokumentasi | Nomor commit pada tabel ini disesuaikan setelah pesan commit dirapikan |
+| 19 Des 2026 | 09.08 | `a278273` | Dokumentasi | Hasil uji usability Worksheet 13 dengan tiga responden ditambahkan |
 | 19 Des 2026 | 09.07 | `a5e55f5` (branch `gh-pages`) | Pengujian | Website diterbitkan ulang tanpa kode UXtweak |
-| 19 Des 2026 | 09.07 | `6860089` | Pengujian | Kode UXtweak dilepas setelah pengujian selesai |
+| 19 Des 2026 | 09.07 | `b3844d3` | Pengujian | Kode UXtweak dilepas setelah pengujian selesai |
 | 19 Des 2026 | 04.42 | `8ce6ad9` (branch `gh-pages`) | Pengujian | Website diterbitkan ulang dengan kode UXtweak |
-| 19 Des 2026 | 04.41 | `fda962e` | Pengujian | Kode UXtweak dipasang pada `dist/index.html` untuk uji usability |
-| 19 Des 2026 | 04.02 | `00ca0cb` | Dokumentasi | Identitas mahasiswa ditambahkan di awal README |
-| 18 Des 2026 | 20.44 | `3d8b3b3` | Dokumentasi | Penulisan README, CHANGELOG, PRD, dan catatan eksperimen dirapikan |
-| 18 Des 2026 | 20.22 | `a3175b0` | Dokumentasi | Branch `main` disamakan dengan versi terbaru |
-| 17 Des 2026 | 16.17 | `8702511` | Dokumentasi | Baris 17 Desember ditambahkan pada tabel ini |
+| 19 Des 2026 | 04.41 | `92248e0` | Pengujian | Kode UXtweak dipasang pada `dist/index.html` untuk uji usability |
+| 19 Des 2026 | 04.02 | `119bdb0` | Dokumentasi | Identitas mahasiswa ditambahkan di awal README |
+| 18 Des 2026 | 20.44 | `516f362` | Dokumentasi | Penulisan README, CHANGELOG, PRD, dan catatan eksperimen dirapikan |
+| 18 Des 2026 | 20.22 | `f7544c6` | Dokumentasi | Branch `main` disamakan dengan versi terbaru |
+| 17 Des 2026 | 16.17 | `c51470a` | Dokumentasi | Baris 17 Desember ditambahkan pada tabel ini |
 | 17 Des 2026 | 15.52 | `28af30e` (branch `gh-pages`) | 1.2 | Website di GitHub Pages diperbarui ke versi 1.2 yang memuat Dashboard |
-| 17 Des 2026 | 15.51 | `a13ec18` | 1.2 | Update Dashboard 6 Desember digabung dengan dokumentasi 12 Desember |
-| 12 Des 2026 | 10.20 | `58639b7` | Dokumentasi | Tabel riwayat update ditambahkan |
-| 12 Des 2026 | 10.16 | `d743c06` | Dokumentasi | Keterangan AI yang dipakai untuk pembaruan dokumentasi ditambahkan |
+| 17 Des 2026 | 15.51 | `2819898` | 1.2 | Update Dashboard 6 Desember digabung dengan dokumentasi 12 Desember |
+| 12 Des 2026 | 10.20 | `efa4124` | Dokumentasi | Tabel riwayat update ditambahkan |
+| 12 Des 2026 | 10.16 | `1488f1a` | Dokumentasi | Keterangan AI yang dipakai untuk pembaruan dokumentasi ditambahkan |
 | 12 Des 2026 | 10.11 | `98f0dc1` (branch `gh-pages`) | 1.1 | Website dipublikasikan melalui GitHub Pages |
-| 12 Des 2026 | 10.10 | `358a6c1` | Dokumentasi | README memuat PRD lengkap dan CHANGELOG dibuat |
+| 12 Des 2026 | 10.10 | `4a66320` | Dokumentasi | README memuat PRD lengkap dan CHANGELOG dibuat |
 | 6 Des 2026 | 23.05 | `b5b374c` | 1.2 | Menu Dashboard, tiga pemeriksaan browser baru, dan bukti tampilan |
 | 6 Des 2026 | 22.57 | `bd6c8e0` | 1.2 | PRD versi 1.2 menambahkan kebutuhan UX07 Dashboard |
 | 17 Nov 2026 | 19.14 | `27d247a` (tag `eksperimen-1-v1.1`) | 1.1 | Label Advanced Search, font DM Sans, dan PRD versi 1.1 |
@@ -29,6 +30,10 @@ Dokumen ini mencatat perubahan pada Eksperimen 1 (PRD Only). Catatan disusun dar
 | 17 Nov 2026 | 18.44 | `eb51373` | 1.0 | PRD.md disiapkan sebagai satu-satunya masukan, serta asal dan hash sumbernya dicatat |
 
 Pembaruan dokumentasi 12 Desember dibuat dari salinan di GitHub yang saat itu masih versi 1.1, karena update Dashboard 6 Desember belum di-push. Kedua jalur tersebut baru digabung pada 17 Desember.
+
+## 19 Desember 2026: Perapian Pesan Commit
+
+Baris co-author pada pesan commit sejak 12 Desember dihapus, sehingga nomor commit-nya berubah. Isi file, tanggal, dan urutan commit tidak berubah. Commit sebelum 12 Desember dan tag rilis tetap sama. Penggunaan Claude (Claude Code) tetap dicatat pada setiap bagian yang dikerjakannya.
 
 ## 19 Desember 2026: Uji Usability dengan Responden
 
@@ -75,7 +80,7 @@ Tidak ada perubahan pada kode aplikasi. Pembaruan ini dikerjakan dengan Claude (
 
 Tidak ada perubahan pada kode aplikasi. Pembaruan ini dibuat dari salinan di GitHub yang saat itu masih versi 1.1.
 
-Pembaruan dokumentasi dan deployment ini dikerjakan dengan Claude (Claude Code), sehingga commit-nya mencantumkan Claude sebagai co-author. Aplikasi dan PRD versi 1.0–1.1 dibuat dengan Codex pada 17 November 2026, sesuai [catatan iterasi](catatan/PROMPT-DAN-ITERASI.md). Hasil eksperimen tidak berubah.
+Pembaruan dokumentasi dan deployment ini dikerjakan dengan Claude (Claude Code). Aplikasi dan PRD versi 1.0–1.1 dibuat dengan Codex pada 17 November 2026, sesuai [catatan iterasi](catatan/PROMPT-DAN-ITERASI.md). Hasil eksperimen tidak berubah.
 
 ### Ditambahkan
 
