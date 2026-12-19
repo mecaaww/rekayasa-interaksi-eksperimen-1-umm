@@ -227,6 +227,6 @@ Pemeriksaan browser bersifat opsional. Pemeriksaan ini memerlukan Playwright dan
 
 Aplikasi ini adalah prototipe antarmuka untuk eksperimen akademik, bukan situs resmi UMM. Semua judul, penulis, dan abstrak pada koleksi merupakan data contoh. Aplikasi tidak terhubung ke database UMM dan tidak menyediakan akun pengguna, unggah karya, maupun unduh dokumen asli. Pencocokan teks hanya dilakukan secara lokal untuk keperluan demo dan tidak menggantikan algoritma pencarian repository.
 
-Kriteria pencarian yang aktif disimpan di URL sehingga hasil pencarian dapat dibuka ulang melalui tautan yang sama. Font DM Sans dimuat dari Google Fonts dengan Arial dan sans-serif sebagai cadangan. Aplikasi tidak memakai analytics dan tidak mengirim kata kunci pencarian ke server.
+Kriteria pencarian yang aktif disimpan di URL sehingga hasil pencarian dapat dibuka ulang melalui tautan yang sama. Font DM Sans dimuat dari Google Fonts dengan Arial dan sans-serif sebagai cadangan. Kata kunci pencarian tidak dikirim ke server aplikasi. Selama uji usability Worksheet 13 pada 19 Desember 2026, website sempat memuat kode UXtweak untuk merekam sesi responden. Kode tersebut sudah dilepas setelah pengujian selesai.
 
-Kelulusan tes teknis belum membuktikan bahwa aplikasi mudah digunakan oleh responden. Uji usability dengan responden dilaksanakan pada Worksheet 13.
+Kelulusan tes teknis belum membuktikan bahwa aplikasi mudah digunakan oleh responden. Uji usability dengan tiga responden dilaksanakan pada Worksheet 13. Masalah terberat pada versi ini adalah menghapus satu kriteria: satu responden gagal dan dua responden berhasil setelah mengulang. Ringkasannya ada di [HASIL-EKSPERIMEN.md](catatan/HASIL-EKSPERIMEN.md#8-hasil-uji-responden).

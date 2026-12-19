@@ -6,7 +6,12 @@ Dokumen ini mencatat perubahan pada Eksperimen 1 (PRD Only). Catatan disusun dar
 
 | Tanggal | Jam | Commit | Versi | Isi update |
 | --- | --- | --- | --- | --- |
-| 19 Des 2026 | 04.02 | – | Dokumentasi | Identitas mahasiswa ditambahkan di awal README |
+| 19 Des 2026 | 09.08 | – | Dokumentasi | Hasil uji usability Worksheet 13 dengan tiga responden ditambahkan |
+| 19 Des 2026 | 09.07 | `a5e55f5` (branch `gh-pages`) | Pengujian | Website diterbitkan ulang tanpa kode UXtweak |
+| 19 Des 2026 | 09.07 | `6860089` | Pengujian | Kode UXtweak dilepas setelah pengujian selesai |
+| 19 Des 2026 | 04.42 | `8ce6ad9` (branch `gh-pages`) | Pengujian | Website diterbitkan ulang dengan kode UXtweak |
+| 19 Des 2026 | 04.41 | `fda962e` | Pengujian | Kode UXtweak dipasang pada `dist/index.html` untuk uji usability |
+| 19 Des 2026 | 04.02 | `00ca0cb` | Dokumentasi | Identitas mahasiswa ditambahkan di awal README |
 | 18 Des 2026 | 20.44 | `3d8b3b3` | Dokumentasi | Penulisan README, CHANGELOG, PRD, dan catatan eksperimen dirapikan |
 | 18 Des 2026 | 20.22 | `a3175b0` | Dokumentasi | Branch `main` disamakan dengan versi terbaru |
 | 17 Des 2026 | 16.17 | `8702511` | Dokumentasi | Baris 17 Desember ditambahkan pada tabel ini |
@@ -24,6 +29,18 @@ Dokumen ini mencatat perubahan pada Eksperimen 1 (PRD Only). Catatan disusun dar
 | 17 Nov 2026 | 18.44 | `eb51373` | 1.0 | PRD.md disiapkan sebagai satu-satunya masukan, serta asal dan hash sumbernya dicatat |
 
 Pembaruan dokumentasi 12 Desember dibuat dari salinan di GitHub yang saat itu masih versi 1.1, karena update Dashboard 6 Desember belum di-push. Kedua jalur tersebut baru digabung pada 17 Desember.
+
+## 19 Desember 2026: Uji Usability dengan Responden
+
+Fungsi dan tampilan aplikasi tidak berubah. Pembaruan ini dikerjakan dengan Claude (Claude Code).
+
+### Ditambahkan
+
+- Kode UXtweak pada `dist/index.html` untuk merekam sesi uji usability Worksheet 13. Kode ini dilepas kembali setelah pengujian selesai.
+
+### Diubah
+
+- README bagian Batasan dan `catatan/HASIL-EKSPERIMEN.md` bagian 8 kini memuat hasil uji responden. Rencana uji dengan Google Form tidak dilaksanakan dan diganti dengan UXtweak.
 
 ## 19 Desember 2026: Identitas Mahasiswa
 

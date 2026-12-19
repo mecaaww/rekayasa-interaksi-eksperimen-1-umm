@@ -67,14 +67,22 @@ Bukti pemeriksaan Dashboard:
 
 ## 7. Hal yang Belum Dapat Disimpulkan
 
-Kelengkapan implementasi dapat dipetakan terhadap kebutuhan pada PRD. Namun, kemudahan penggunaan oleh responden, tingkat penyelesaian tanpa bantuan, jumlah kesalahan pengguna, dan perbandingan kualitas dengan Eksperimen 2 belum memiliki data. Kesesuaian dengan DESIGN-SYSTEM tidak dinilai karena dokumen tersebut bukan dokumen masukan eksperimen ini. Tidak ada skor UX, CSAT, maupun hasil penelitian yang dibuat tanpa data.
+Kelengkapan implementasi dapat dipetakan terhadap kebutuhan pada PRD. Kemudahan penggunaan baru diuji oleh tiga responden (lihat bagian 8), sehingga hasilnya belum dapat digeneralisasi dan belum cukup untuk menyatakan Eksperimen 1 atau Eksperimen 2 lebih baik. Kesesuaian dengan DESIGN-SYSTEM tidak dinilai karena dokumen tersebut bukan dokumen masukan eksperimen ini. Tidak ada skor UX, CSAT, maupun hasil penelitian yang dibuat tanpa data.
 
-## 8. Rencana Uji Responden
+## 8. Hasil Uji Responden
 
-Rancangan awal uji responden memuat empat tugas. Pada Worksheet 13, tugas ketiga dan keempat digabung sehingga pengujian memakai tiga tugas berikut untuk kedua versi.
+Uji usability dilaksanakan pada 19 Desember 2026 dengan UXtweak. Tiga responden (R1, R2, dan R3) mengerjakan tiga langkah yang sama pada Eksperimen 1 (Versi A), lalu pada Eksperimen 2 (Versi B). Keberhasilan dinilai dari rekaman, bukan dari jawaban responden.
 
-1. Mencari karya tentang usability, lalu mengganti pencarian menjadi machine learning dari halaman hasil.
-2. Menemukan artikel karya Nadia tahun 2024 dari Program Studi Informatika.
-3. Menyebutkan kriteria yang sedang aktif, menghapus batas program studi tanpa menghapus kriteria lain, lalu membuka detail karya dan kembali ke daftar hasil.
+| Langkah | Hasil pada Versi A | Median waktu |
+| --- | --- | --- |
+| 1. Mencari usability, lalu machine learning dari halaman hasil | 3 dari 3 berhasil, 1 di antaranya dengan kesulitan | 42 detik |
+| 2. Menemukan artikel Nadia tahun 2024 dari Informatika | 3 dari 3 berhasil, 1 di antaranya dengan kesulitan | 24 detik |
+| 3a. Menghapus batas program studi tanpa mengubah kriteria lain | 2 dari 3 berhasil dengan kesulitan, 1 gagal | 34,5 detik |
+| 3b. Membuka detail karya, lalu kembali ke daftar hasil | Tidak dikerjakan | – |
 
-Rincian metode dan data yang dikumpulkan ada di [rencana uji usability](https://github.com/mecaaww/rekayasa-interaksi-eksperimen-2-umm/blob/main/catatan/PANDUAN-UJI-RESPONDEN.md) pada repository Eksperimen 2. Hasilnya dilaporkan pada laporan Worksheet 13.
+Temuan utama pada versi ini:
+
+1. Satu kriteria tidak dapat dihapus langsung. R1 memakai "Hapus semua kriteria" sehingga semua kriteria hilang, sedangkan R2 dan R3 harus mengubah formulir Advanced Search.
+2. Kata kunci yang berisi nama dan tahun tidak memberi hasil. R3 mencari "Nadia 2024" dan mendapat 0 hasil, padahal artikelnya tersedia.
+
+Metode dan batas pengujian dijelaskan di [PANDUAN-UJI-RESPONDEN.md](https://github.com/mecaaww/rekayasa-interaksi-eksperimen-2-umm/blob/main/catatan/PANDUAN-UJI-RESPONDEN.md) pada repository Eksperimen 2. Analisis lengkapnya ada di laporan Worksheet 13.
